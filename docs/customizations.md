@@ -185,7 +185,7 @@ These are the display formats we're customizing:
 with the following field settings:
 - Disable Mukurtu Mobile Sync even though field may say it is hidden
 - Topic (renamed from Category)
-  - Click gear to right to set label, click Update
+  - Click gear to right to set label, uncheck "Link to term", click Update
 - Summary
 - Tribe(s) (renamed from Tribal Affiliation)
   - Label: Inline
@@ -213,14 +213,14 @@ Display customizations:
     - Transcription
   - Location
   - Identifier (previously renamed from Image Identifier)
-  - Citation
+  - Citation -- Make sure this is "Default" rather than "Services Raw" format
   - Related Content
 - Right:
   - Original Date
   - Topic (renamed from Category)
-  - Tribe(s) (renamed from Tribal Affiliation)
+  - Tribe(s) (renamed from Tribal Affiliation)--make sure this is "Separated" rather than "Rendered Entity" format
   - People
-  - Places (renamed from Location Description]
+  - Places (renamed from Location Description)
   - Format
   - Type
   - Collections
@@ -246,7 +246,12 @@ Display customizations:
   - Keywords
   - Community
   - Protocol
+  - Keywords
   - Language
+
+Admin UI Screenshot:
+- [Full content display
+  config](images/digital-heritage-full-content-display-config.png)
 
 ## Allowed HTML Elements
 The allowed HTML elements within user-written and imported content may be
@@ -330,7 +335,7 @@ of "Link display". Click the radio next to "Custom URL" and enter
 
 Click "Save".
 
-Searches should know work from anywhere on the site
+Searches should now work from anywhere on the site
 
 ### Mukurtu 2.1.8
 Mukurtu wasn't able to handle the customization of the search form itself
@@ -402,6 +407,10 @@ value `/digital-heritage` were the settings tried.
     - In the right column click MUKURTU_THEME_BLOCKS and check Mukurtu Theme Frontpage Hero Image, then click "+ Add" to the right of "Top Bar"
     - In the right column click System and check Main page content, then click "+ Add" to the right of "Content"
     - In the right column click View: Browse Digital Heritage by Category, then click "+ Add" to the right of "Content"
+    - Click Save
+- On home page, near bottom
+    - Click gear at top right of category boxes
+    - Change Title to "Browse by Topic" (rather than "Browse by Category")
     - Click Save
 
 ## CSS changes
