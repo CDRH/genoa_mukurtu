@@ -315,7 +315,7 @@ of "Link display". Click the radio next to "Custom URL" and enter
 
 Click "Save".
 
-Searches should know work from anywhere on the site
+Searches should now work from anywhere on the site
 
 ### Mukurtu 2.1.8
 Mukurtu wasn't able to handle the customization of the search form itself
